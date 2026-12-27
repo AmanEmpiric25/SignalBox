@@ -6,7 +6,7 @@ SignalBox captures the notifications your other applications post, keeps them in
 a searchable local history, groups them by application and priority, and shows
 you what is actually making your phone noisy.
 
-> ### Read this before you judge the code
+> ### Read this before you judge the codebase
 >
 > SignalBox is an **open-source collaboration and learning project**. It has a
 > working foundation and a professional UI, and it also contains **12 deliberately
